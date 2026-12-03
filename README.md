@@ -214,6 +214,14 @@ Open [http://localhost:3000](http://localhost:3000) to view the application.
 - **Non-Diagnostic Disclaimer**: SevaMitr is a clinical decision-support and telemetry monitoring tool; it does not generate autonomous medical diagnoses without physician oversight.
 
 ---
+## 📄 License
 
+**NOT FOR USE — Proprietary & Confidential**
+
+Copyright © 2026 Kunal Saini. All rights reserved.
+
+This repository, its source code, assets, and associated documentation are proprietary and confidential. No license, right, or permission is granted to use, run, copy, modify, merge, distribute, publish, sublicense, or sell copies of this software, in whole or in part, for any commercial or non-commercial purpose.
+
+For complete terms and conditions, see the [LICENSE](LICENSE) file.
 
 
